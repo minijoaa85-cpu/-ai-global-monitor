@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-11-30T02:08:34.076408+00:00",
+  "updated_at": "2026-12-01T02:57:37.598665+00:00",
   "items": [
+    {
+      "source": "GitHub Copilot",
+      "title": "Copilot code review billing will default to the organization",
+      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30…",
+      "summary_ko": "GitHub Copilot의 Copilot 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
+      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "category": "업데이트",
+      "published_at": "2026-11-30T20:51:31+00:00",
+      "published_day": "2026-11-30"
+    },
+    {
+      "source": "GitHub Copilot",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and cha…",
+      "summary_ko": "GitHub Copilot의 Copilot 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "category": "업데이트",
+      "published_at": "2026-11-30T20:01:12+00:00",
+      "published_day": "2026-11-30"
+    },
+    {
+      "source": "Google AI",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "summary_ko": "Google AI의 AI 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "category": "업데이트",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "published_day": "2026-11-30"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "새 모델·제품 공개 관련 공식 발표입니다. 세부 출시 조건은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 AI 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "category": "신모델·출시",
+      "published_at": "2026-11-30T16:17:39+00:00",
+      "published_day": "2026-11-30"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "category": "연구·동향",
+      "published_at": "2026-11-30T15:10:01+00:00",
+      "published_day": "2026-11-30"
+    },
+    {
+      "source": "Google AI",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "summary_ko": "Google AI에서 AI 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "category": "신모델·출시",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "published_day": "2026-11-30"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "category": "연구·동향",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "published_day": "2026-11-30"
+    },
     {
       "source": "Hugging Face Blog",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -13,16 +83,6 @@
     },
     {
       "source": "Hugging Face Blog",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "category": "연구·동향",
-      "published_at": "2026-11-26T05:05:36+00:00",
-      "published_day": "2026-11-26"
-    },
-    {
-      "source": "Hugging Face Blog",
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
       "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
@@ -30,26 +90,6 @@
       "category": "연구·동향",
       "published_at": "2026-11-26T00:00:00+00:00",
       "published_day": "2026-11-26"
-    },
-    {
-      "source": "GitHub Copilot",
-      "title": "Copilot code review billing will default to the organization",
-      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30…",
-      "summary_ko": "GitHub Copilot의 Copilot 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
-      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-      "category": "업데이트",
-      "published_at": "2026-11-25T22:19:23+00:00",
-      "published_day": "2026-11-25"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Where scientists draw the line on AI agents",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "category": "연구·동향",
-      "published_at": "2026-11-25T18:52:55+00:00",
-      "published_day": "2026-11-25"
     },
     {
       "source": "Hugging Face Blog",
@@ -103,20 +143,20 @@
     },
     {
       "source": "OpenAI",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "summary_ko": "OpenAI에서 발표한 GPT 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "category": "연구·동향",
       "published_at": "2026-11-24T00:00:00+00:00",
       "published_day": "2026-11-24"
     },
     {
       "source": "OpenAI",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "summary_ko": "OpenAI에서 발표한 GPT 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "category": "연구·동향",
       "published_at": "2026-11-24T00:00:00+00:00",
       "published_day": "2026-11-24"
@@ -222,16 +262,6 @@
       "published_day": "2026-11-19"
     },
     {
-      "source": "OpenAI",
-      "title": "Explore the Codex Security Plugin",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "category": "연구·동향",
-      "published_at": "2026-11-19T00:00:00+00:00",
-      "published_day": "2026-11-19"
-    },
-    {
       "source": "Hugging Face Blog",
       "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
       "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
@@ -290,33 +320,13 @@
       "category": "신모델·출시",
       "published_at": "2026-11-10T19:00:00+00:00",
       "published_day": "2026-11-10"
-    },
-    {
-      "source": "Google AI",
-      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "summary": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.",
-      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-      "category": "연구·동향",
-      "published_at": "2026-11-10T14:00:00+00:00",
-      "published_day": "2026-11-10"
-    },
-    {
-      "source": "Google AI",
-      "title": "Google Cloud launches Gemini for healthcare.",
-      "summary": "Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.",
-      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/",
-      "category": "신모델·출시",
-      "published_at": "2026-11-10T13:00:00+00:00",
-      "published_day": "2026-11-10"
     }
   ],
   "sources": {
-    "OpenAI": "OK: 43 recent links",
-    "Google AI": "OK: 10 recent links",
-    "Hugging Face Blog": "OK: 19 recent links",
-    "GitHub Copilot": "OK: 1 recent links"
+    "OpenAI": "OK: 39 recent links",
+    "Google AI": "OK: 12 recent links",
+    "Hugging Face Blog": "OK: 17 recent links",
+    "GitHub Copilot": "OK: 2 recent links"
   },
   "policy": "Source titles and short feed excerpts only; open the publisher URL for full details.",
   "note": "These releases can inform future rankings but are NOT performance forecasts."
