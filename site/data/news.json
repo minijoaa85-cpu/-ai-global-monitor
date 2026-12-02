@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-01T02:57:37.598665+00:00",
+  "updated_at": "2026-12-02T03:06:27.893088+00:00",
   "items": [
     {
-      "source": "GitHub Copilot",
-      "title": "Copilot code review billing will default to the organization",
-      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30…",
-      "summary_ko": "GitHub Copilot의 Copilot 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
-      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-      "category": "업데이트",
-      "published_at": "2026-11-30T20:51:31+00:00",
-      "published_day": "2026-11-30"
+      "source": "OpenAI",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "category": "연구·동향",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "published_day": "2026-12-01"
     },
     {
-      "source": "GitHub Copilot",
-      "title": "Automation and more in GitHub Copilot for JetBrains",
-      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and cha…",
-      "summary_ko": "GitHub Copilot의 Copilot 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
-      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-      "category": "업데이트",
-      "published_at": "2026-11-30T20:01:12+00:00",
-      "published_day": "2026-11-30"
+      "source": "Hugging Face Blog",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "summary": "새 모델·제품 공개 관련 공식 발표입니다. 세부 출시 조건은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 AI 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "category": "신모델·출시",
+      "published_at": "2026-12-01T15:56:55+00:00",
+      "published_day": "2026-12-01"
     },
     {
       "source": "Google AI",
@@ -29,16 +29,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "category": "업데이트",
       "published_at": "2026-11-30T17:00:00+00:00",
-      "published_day": "2026-11-30"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "summary": "새 모델·제품 공개 관련 공식 발표입니다. 세부 출시 조건은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 AI 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "category": "신모델·출시",
-      "published_at": "2026-11-30T16:17:39+00:00",
       "published_day": "2026-11-30"
     },
     {
@@ -90,16 +80,6 @@
       "category": "연구·동향",
       "published_at": "2026-11-26T00:00:00+00:00",
       "published_day": "2026-11-26"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "An Indic Voice Agent with CUGA",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "category": "연구·동향",
-      "published_at": "2026-11-25T10:22:09+00:00",
-      "published_day": "2026-11-25"
     },
     {
       "source": "Hugging Face Blog",
@@ -252,16 +232,6 @@
       "published_day": "2026-11-19"
     },
     {
-      "source": "OpenAI",
-      "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-      "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-      "summary_ko": "OpenAI의 GPT 관련 평가·성능 관련 발표입니다. 실제 순위 및 비교 근거는 원문에서 확인하세요.",
-      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "category": "평가·성능",
-      "published_at": "2026-11-19T08:00:00+00:00",
-      "published_day": "2026-11-19"
-    },
-    {
       "source": "Hugging Face Blog",
       "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
       "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
@@ -279,6 +249,16 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
       "category": "신모델·출시",
       "published_at": "2026-11-18T17:00:00+00:00",
+      "published_day": "2026-11-18"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/moe-expert-streaming",
+      "category": "연구·동향",
+      "published_at": "2026-11-18T00:00:00+00:00",
       "published_day": "2026-11-18"
     },
     {
@@ -310,23 +290,13 @@
       "category": "신모델·출시",
       "published_at": "2026-11-11T18:00:00+00:00",
       "published_day": "2026-11-11"
-    },
-    {
-      "source": "Google AI",
-      "title": "Gemini Intelligence: New features, on more devices",
-      "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
-      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-      "category": "신모델·출시",
-      "published_at": "2026-11-10T19:00:00+00:00",
-      "published_day": "2026-11-10"
     }
   ],
   "sources": {
-    "OpenAI": "OK: 39 recent links",
-    "Google AI": "OK: 12 recent links",
-    "Hugging Face Blog": "OK: 17 recent links",
-    "GitHub Copilot": "OK: 2 recent links"
+    "OpenAI": "OK: 37 recent links",
+    "Google AI": "OK: 9 recent links",
+    "Hugging Face Blog": "OK: 15 recent links",
+    "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
   "policy": "Source titles and short feed excerpts only; open the publisher URL for full details.",
   "note": "These releases can inform future rankings but are NOT performance forecasts."
