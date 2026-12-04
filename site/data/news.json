@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-03T03:20:39.167279+00:00",
+  "updated_at": "2026-12-04T02:55:58.825164+00:00",
   "items": [
+    {
+      "source": "Hugging Face Blog",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 Qwen 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/qwen4",
+      "category": "연구·동향",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "published_day": "2026-12-04"
+    },
+    {
+      "source": "Google AI",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "category": "신모델·출시",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "published_day": "2026-12-03"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "category": "연구·동향",
+      "published_at": "2026-12-03T15:55:32+00:00",
+      "published_day": "2026-12-03"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "category": "연구·동향",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "published_day": "2026-12-03"
+    },
+    {
+      "source": "Google AI",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "category": "신모델·출시",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "published_day": "2026-12-03"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "category": "연구·동향",
+      "published_at": "2026-12-03T05:01:31+00:00",
+      "published_day": "2026-12-03"
+    },
     {
       "source": "OpenAI",
       "title": "The demand for frontier intelligence",
@@ -9,16 +69,6 @@
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "category": "연구·동향",
       "published_at": "2026-12-02T20:00:00+00:00",
-      "published_day": "2026-12-02"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "summary": "새 모델·제품 공개 관련 공식 발표입니다. 세부 출시 조건은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 AI 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "category": "신모델·출시",
-      "published_at": "2026-12-02T15:59:23+00:00",
       "published_day": "2026-12-02"
     },
     {
@@ -113,6 +163,16 @@
     },
     {
       "source": "Hugging Face Blog",
+      "title": "Evaluating agents entirely on the Hub",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "category": "연구·동향",
+      "published_at": "2026-11-28T00:00:00+00:00",
+      "published_day": "2026-11-28"
+    },
+    {
+      "source": "Hugging Face Blog",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "summary": "AI 평가 및 성능 관련 발표입니다. 방법론과 근거는 원문에서 확인하세요.",
       "summary_ko": "Hugging Face Blog의 Llama 관련 평가·성능 관련 발표입니다. 실제 순위 및 비교 근거는 원문에서 확인하세요.",
@@ -182,16 +242,6 @@
       "published_day": "2026-11-24"
     },
     {
-      "source": "OpenAI",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "category": "연구·동향",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "published_day": "2026-11-24"
-    },
-    {
       "source": "Google AI",
       "title": "A more tailored Google Search that’s uniquely yours",
       "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
@@ -212,26 +262,6 @@
       "published_day": "2026-11-23"
     },
     {
-      "source": "Hugging Face Blog",
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "summary": "AI 평가 및 성능 관련 발표입니다. 방법론과 근거는 원문에서 확인하세요.",
-      "summary_ko": "Hugging Face Blog의 AI 관련 평가·성능 관련 발표입니다. 실제 순위 및 비교 근거는 원문에서 확인하세요.",
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "category": "평가·성능",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "published_day": "2026-11-20"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "summary": "AI 평가 및 성능 관련 발표입니다. 방법론과 근거는 원문에서 확인하세요.",
-      "summary_ko": "Hugging Face Blog의 AI 관련 평가·성능 관련 발표입니다. 실제 순위 및 비교 근거는 원문에서 확인하세요.",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "category": "평가·성능",
-      "published_at": "2026-11-20T00:00:00+00:00",
-      "published_day": "2026-11-20"
-    },
-    {
       "source": "Google AI",
       "title": "Introducing Tool Retrieval in the Gemini API",
       "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
@@ -240,16 +270,6 @@
       "category": "신모델·출시",
       "published_at": "2026-11-19T18:00:00+00:00",
       "published_day": "2026-11-19"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "category": "연구·동향",
-      "published_at": "2026-11-18T19:54:56+00:00",
-      "published_day": "2026-11-18"
     },
     {
       "source": "Google AI",
@@ -270,22 +290,12 @@
       "category": "신모델·출시",
       "published_at": "2026-11-17T17:00:00+00:00",
       "published_day": "2026-11-17"
-    },
-    {
-      "source": "Google AI",
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "summary": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.",
-      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "category": "신모델·출시",
-      "published_at": "2026-11-12T18:00:00+00:00",
-      "published_day": "2026-11-12"
     }
   ],
   "sources": {
-    "OpenAI": "OK: 38 recent links",
-    "Google AI": "OK: 8 recent links",
-    "Hugging Face Blog": "OK: 14 recent links",
+    "OpenAI": "OK: 36 recent links",
+    "Google AI": "OK: 9 recent links",
+    "Hugging Face Blog": "OK: 16 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
   "policy": "Source titles and short feed excerpts only; open the publisher URL for full details.",
