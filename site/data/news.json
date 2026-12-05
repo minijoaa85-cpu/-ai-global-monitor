@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-04T02:55:58.825164+00:00",
+  "updated_at": "2026-12-05T02:18:18.333815+00:00",
   "items": [
+    {
+      "source": "Hugging Face Blog",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "category": "연구·동향",
+      "published_at": "2026-12-04T15:30:06+00:00",
+      "published_day": "2026-12-04"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "category": "연구·동향",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "published_day": "2026-12-04"
+    },
     {
       "source": "Hugging Face Blog",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -232,16 +252,6 @@
       "published_day": "2026-11-24"
     },
     {
-      "source": "OpenAI",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "summary_ko": "OpenAI에서 발표한 GPT 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "category": "연구·동향",
-      "published_at": "2026-11-24T00:00:00+00:00",
-      "published_day": "2026-11-24"
-    },
-    {
       "source": "Google AI",
       "title": "A more tailored Google Search that’s uniquely yours",
       "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
@@ -249,16 +259,6 @@
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "category": "연구·동향",
       "published_at": "2026-11-23T17:00:00+00:00",
-      "published_day": "2026-11-23"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "How to build and maintain an agentic evaluation",
-      "summary": "AI 평가 및 성능 관련 발표입니다. 방법론과 근거는 원문에서 확인하세요.",
-      "summary_ko": "Hugging Face Blog의 AI 관련 평가·성능 관련 발표입니다. 실제 순위 및 비교 근거는 원문에서 확인하세요.",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "category": "평가·성능",
-      "published_at": "2026-11-23T00:00:00+00:00",
       "published_day": "2026-11-23"
     },
     {
@@ -293,9 +293,9 @@
     }
   ],
   "sources": {
-    "OpenAI": "OK: 36 recent links",
+    "OpenAI": "OK: 35 recent links",
     "Google AI": "OK: 9 recent links",
-    "Hugging Face Blog": "OK: 16 recent links",
+    "Hugging Face Blog": "OK: 17 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
   "policy": "Source titles and short feed excerpts only; open the publisher URL for full details.",
