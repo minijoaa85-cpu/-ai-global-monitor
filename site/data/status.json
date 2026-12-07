@@ -1,20 +1,20 @@
 {
   "version": "4.0",
-  "week": "2026-11-30",
-  "collected_at": "2026-11-30T01:37:39.775296+00:00",
+  "week": "2026-12-07",
+  "collected_at": "2026-12-07T01:34:18.498913+00:00",
   "sources": {
     "Arena / text": "OK: 100 fresh rows",
     "Arena / text_style_control": "OK: 100 fresh rows",
     "Arena / webdev": "OK: 100 fresh rows",
     "Arena / search": "OK: 45 fresh rows",
     "Arena / vision": "OK: 100 fresh rows",
-    "Arena / document": "OK: 46 fresh rows",
-    "Arena / agent": "OK: 69 fresh rows",
+    "Arena / document": "OK: 48 fresh rows",
+    "Arena / agent": "OK: 78 fresh rows",
     "Artificial Analysis": "INTERNAL ONLY: Free API redistribution restricted; not published",
     "LiveBench": "NOT ENABLED: license/schema verification pending"
   },
-  "published_records": 560,
-  "fresh_records": 560,
+  "published_records": 571,
+  "fresh_records": 571,
   "stale_records": 0,
   "license_note": "Arena CC BY 4.0; each leaderboard is a partial sample (up to 100 rows) of the latest split. AA Free API is not published."
 }
