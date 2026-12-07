@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:59:18.522754+00:00",
+  "updated_at": "2026-12-07T02:05:18.107425+00:00",
   "items": [
     {
       "source": "OpenAI",
@@ -293,9 +293,9 @@
     }
   ],
   "sources": {
-    "OpenAI": "OK: 36 recent links",
+    "OpenAI": "OK: 34 recent links",
     "Google AI": "OK: 9 recent links",
-    "Hugging Face Blog": "OK: 17 recent links",
+    "Hugging Face Blog": "OK: 16 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
   "policy": "Source titles and short feed excerpts only; open the publisher URL for full details.",
