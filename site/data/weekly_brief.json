@@ -1,19 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T02:05:20.559884+00:00",
+  "generated_at": "2026-12-08T02:08:57.383530+00:00",
   "benchmark_week": "2026-12-07",
   "latest_model_count": 223,
   "benchmark_records": 571,
   "benchmark_boards": 7,
-  "weekly_news_count": 19,
+  "weekly_news_count": 16,
   "headline": "이번 주는 연구·동향 소식이 두드러졌으며, Arena 7개 평가 영역의 최신 공개 점수를 확인했습니다.",
   "insights": [
-    "공식 링크 기준 최근 7일은 연구·동향 기사 14건이 가장 많이 수집됐습니다. 수집량은 업계 전체 관심도를 대표하지 않습니다.",
+    "공식 링크 기준 최근 7일은 연구·동향 기사 12건이 가장 많이 수집됐습니다. 수집량은 업계 전체 관심도를 대표하지 않습니다.",
     "동일 평가 조건의 점수 상승 94건·하락 112건(변동 206건). 예시: 에이전트 영역에서 Qwen3.8-Flash-Next 공식 순위 하락 10계단. 표본 제한과 신뢰구간을 함께 확인해야 합니다.",
-    "최근 공식 발표: Google AI의 ‘Introducing mid-conversation instructions in the Gemini API’ 관련 세부 사항은 원문을 확인하세요."
+    "최근 공식 발표: Google AI의 ‘Join Google and Kaggle’s new AI Evaluation Intensive’ 관련 세부 사항은 원문을 확인하세요."
   ],
   "quality_flags": [],
   "top_news": [
+    {
+      "source": "Google AI",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published_at": "2026-12-07T18:00:00+00:00"
+    },
     {
       "source": "Google AI",
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -25,12 +31,6 @@
       "title": "3 Gemini holiday trends — and prompts to try",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
       "published_at": "2026-12-03T14:00:00+00:00"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "published_at": "2026-12-02T00:00:00+00:00"
     }
   ],
   "benchmark_source_url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",

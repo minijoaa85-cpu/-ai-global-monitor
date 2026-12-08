@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-07T02:05:18.107425+00:00",
+  "updated_at": "2026-12-08T02:08:55.194820+00:00",
   "items": [
+    {
+      "source": "Google AI",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "summary_ko": "Google AI의 AI 관련 평가·성능 관련 발표입니다. 실제 순위 및 비교 근거는 원문에서 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "category": "평가·성능",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "published_day": "2026-12-07"
+    },
     {
       "source": "OpenAI",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -293,8 +303,8 @@
     }
   ],
   "sources": {
-    "OpenAI": "OK: 34 recent links",
-    "Google AI": "OK: 9 recent links",
+    "OpenAI": "OK: 27 recent links",
+    "Google AI": "OK: 10 recent links",
     "Hugging Face Blog": "OK: 16 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
