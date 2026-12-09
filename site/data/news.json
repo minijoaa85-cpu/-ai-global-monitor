@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-08T02:08:55.194820+00:00",
+  "updated_at": "2026-12-09T02:08:54.879927+00:00",
   "items": [
+    {
+      "source": "Hugging Face Blog",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "category": "연구·동향",
+      "published_at": "2026-12-08T20:06:21+00:00",
+      "published_day": "2026-12-08"
+    },
+    {
+      "source": "Google AI",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "category": "연구·동향",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "published_day": "2026-12-08"
+    },
+    {
+      "source": "Google AI",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "category": "연구·동향",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "published_day": "2026-12-08"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "category": "연구·동향",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "published_day": "2026-12-08"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "category": "연구·동향",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "published_day": "2026-12-08"
+    },
     {
       "source": "Google AI",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -59,16 +109,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "category": "신모델·출시",
       "published_at": "2026-12-03T18:00:00+00:00",
-      "published_day": "2026-12-03"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "category": "연구·동향",
-      "published_at": "2026-12-03T15:55:32+00:00",
       "published_day": "2026-12-03"
     },
     {
@@ -192,16 +232,6 @@
       "published_day": "2026-11-30"
     },
     {
-      "source": "OpenAI",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "category": "연구·동향",
-      "published_at": "2026-11-30T08:00:00+00:00",
-      "published_day": "2026-11-30"
-    },
-    {
       "source": "Hugging Face Blog",
       "title": "Evaluating agents entirely on the Hub",
       "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
@@ -252,16 +282,6 @@
       "published_day": "2026-11-24"
     },
     {
-      "source": "OpenAI",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "summary_ko": "OpenAI에서 GPT 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "category": "신모델·출시",
-      "published_at": "2026-11-24T13:00:00+00:00",
-      "published_day": "2026-11-24"
-    },
-    {
       "source": "Google AI",
       "title": "A more tailored Google Search that’s uniquely yours",
       "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
@@ -280,32 +300,12 @@
       "category": "신모델·출시",
       "published_at": "2026-11-19T18:00:00+00:00",
       "published_day": "2026-11-19"
-    },
-    {
-      "source": "Google AI",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "category": "신모델·출시",
-      "published_at": "2026-11-18T17:00:00+00:00",
-      "published_day": "2026-11-18"
-    },
-    {
-      "source": "Google AI",
-      "title": "Put Gemini to work for you",
-      "summary": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on you…",
-      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "category": "신모델·출시",
-      "published_at": "2026-11-17T17:00:00+00:00",
-      "published_day": "2026-11-17"
     }
   ],
   "sources": {
-    "OpenAI": "OK: 27 recent links",
-    "Google AI": "OK: 10 recent links",
-    "Hugging Face Blog": "OK: 16 recent links",
+    "OpenAI": "OK: 25 recent links",
+    "Google AI": "OK: 11 recent links",
+    "Hugging Face Blog": "OK: 14 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
   "policy": "Source titles and short feed excerpts only; open the publisher URL for full details.",

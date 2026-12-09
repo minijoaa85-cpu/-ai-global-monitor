@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T02:08:57.383530+00:00",
+  "generated_at": "2026-12-09T02:08:57.203495+00:00",
   "benchmark_week": "2026-12-07",
   "latest_model_count": 223,
   "benchmark_records": 571,
   "benchmark_boards": 7,
-  "weekly_news_count": 16,
+  "weekly_news_count": 15,
   "headline": "이번 주는 연구·동향 소식이 두드러졌으며, Arena 7개 평가 영역의 최신 공개 점수를 확인했습니다.",
   "insights": [
     "공식 링크 기준 최근 7일은 연구·동향 기사 12건이 가장 많이 수집됐습니다. 수집량은 업계 전체 관심도를 대표하지 않습니다.",
