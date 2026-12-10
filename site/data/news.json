@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-09T02:08:54.879927+00:00",
+  "updated_at": "2026-12-10T02:39:09.507796+00:00",
   "items": [
+    {
+      "source": "Google AI",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "category": "연구·동향",
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "published_day": "2026-12-09"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "category": "연구·동향",
+      "published_at": "2026-12-09T19:14:53+00:00",
+      "published_day": "2026-12-09"
+    },
+    {
+      "source": "OpenAI",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "category": "연구·동향",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "published_day": "2026-12-09"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "category": "연구·동향",
+      "published_at": "2026-12-09T17:04:49+00:00",
+      "published_day": "2026-12-09"
+    },
+    {
+      "source": "Google AI",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "category": "연구·동향",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "published_day": "2026-12-09"
+    },
+    {
+      "source": "OpenAI",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "category": "연구·동향",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "published_day": "2026-12-09"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "summary": "새 모델·제품 공개 관련 공식 발표입니다. 세부 출시 조건은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 AI 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "category": "신모델·출시",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "published_day": "2026-12-09"
+    },
     {
       "source": "Hugging Face Blog",
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
@@ -172,16 +242,6 @@
       "published_day": "2026-12-02"
     },
     {
-      "source": "OpenAI",
-      "title": "Bringing dots to more people in ChatGPT",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work…",
-      "summary_ko": "OpenAI에서 발표한 GPT 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "category": "연구·동향",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "published_day": "2026-12-02"
-    },
-    {
       "source": "Hugging Face Blog",
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "summary": "AI 평가 및 성능 관련 발표입니다. 방법론과 근거는 원문에서 확인하세요.",
@@ -190,16 +250,6 @@
       "category": "평가·성능",
       "published_at": "2026-12-02T00:00:00+00:00",
       "published_day": "2026-12-02"
-    },
-    {
-      "source": "OpenAI",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "category": "연구·동향",
-      "published_at": "2026-12-01T16:30:00+00:00",
-      "published_day": "2026-12-01"
     },
     {
       "source": "Google AI",
@@ -242,36 +292,6 @@
       "published_day": "2026-11-28"
     },
     {
-      "source": "Hugging Face Blog",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "AI 평가 및 성능 관련 발표입니다. 방법론과 근거는 원문에서 확인하세요.",
-      "summary_ko": "Hugging Face Blog의 Llama 관련 평가·성능 관련 발표입니다. 실제 순위 및 비교 근거는 원문에서 확인하세요.",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "category": "평가·성능",
-      "published_at": "2026-11-26T11:37:17+00:00",
-      "published_day": "2026-11-26"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "category": "연구·동향",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "published_day": "2026-11-26"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "category": "연구·동향",
-      "published_at": "2026-11-25T00:00:00+00:00",
-      "published_day": "2026-11-25"
-    },
-    {
       "source": "Google AI",
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
       "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
@@ -280,32 +300,12 @@
       "category": "신모델·출시",
       "published_at": "2026-11-24T16:00:00+00:00",
       "published_day": "2026-11-24"
-    },
-    {
-      "source": "Google AI",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "category": "연구·동향",
-      "published_at": "2026-11-23T17:00:00+00:00",
-      "published_day": "2026-11-23"
-    },
-    {
-      "source": "Google AI",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "category": "신모델·출시",
-      "published_at": "2026-11-19T18:00:00+00:00",
-      "published_day": "2026-11-19"
     }
   ],
   "sources": {
-    "OpenAI": "OK: 25 recent links",
-    "Google AI": "OK: 11 recent links",
-    "Hugging Face Blog": "OK: 14 recent links",
+    "OpenAI": "OK: 22 recent links",
+    "Google AI": "OK: 12 recent links",
+    "Hugging Face Blog": "OK: 16 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
   "policy": "Source titles and short feed excerpts only; open the publisher URL for full details.",
