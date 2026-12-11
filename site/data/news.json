@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-10T02:39:09.507796+00:00",
+  "updated_at": "2026-12-11T02:32:27.770942+00:00",
   "items": [
+    {
+      "source": "Hugging Face Blog",
+      "title": "The Open Data Behind Nemotron Models",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "category": "연구·동향",
+      "published_at": "2026-12-10T19:15:09+00:00",
+      "published_day": "2026-12-10"
+    },
+    {
+      "source": "Google AI",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "summary_ko": "Google AI의 AI 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "category": "업데이트",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "published_day": "2026-12-10"
+    },
+    {
+      "source": "Google AI",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "category": "연구·동향",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "published_day": "2026-12-10"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "category": "연구·동향",
+      "published_at": "2026-12-10T15:05:52+00:00",
+      "published_day": "2026-12-10"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Accelerating Color’s beta development with open models",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/color-speech",
+      "category": "연구·동향",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "published_day": "2026-12-10"
+    },
     {
       "source": "Google AI",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -70,16 +120,6 @@
       "category": "신모델·출시",
       "published_at": "2026-12-09T00:00:00+00:00",
       "published_day": "2026-12-09"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "category": "연구·동향",
-      "published_at": "2026-12-08T20:06:21+00:00",
-      "published_day": "2026-12-08"
     },
     {
       "source": "Google AI",
@@ -202,16 +242,6 @@
       "published_day": "2026-12-03"
     },
     {
-      "source": "Hugging Face Blog",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "category": "연구·동향",
-      "published_at": "2026-12-03T05:01:31+00:00",
-      "published_day": "2026-12-03"
-    },
-    {
       "source": "OpenAI",
       "title": "The demand for frontier intelligence",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -270,42 +300,12 @@
       "category": "연구·동향",
       "published_at": "2026-11-30T15:10:01+00:00",
       "published_day": "2026-11-30"
-    },
-    {
-      "source": "Google AI",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "summary_ko": "Google AI에서 AI 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "category": "신모델·출시",
-      "published_at": "2026-11-30T15:00:00+00:00",
-      "published_day": "2026-11-30"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Evaluating agents entirely on the Hub",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
-      "category": "연구·동향",
-      "published_at": "2026-11-28T00:00:00+00:00",
-      "published_day": "2026-11-28"
-    },
-    {
-      "source": "Google AI",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "category": "신모델·출시",
-      "published_at": "2026-11-24T16:00:00+00:00",
-      "published_day": "2026-11-24"
     }
   ],
   "sources": {
-    "OpenAI": "OK: 22 recent links",
-    "Google AI": "OK: 12 recent links",
-    "Hugging Face Blog": "OK: 16 recent links",
+    "OpenAI": "OK: 20 recent links",
+    "Google AI": "OK: 13 recent links",
+    "Hugging Face Blog": "OK: 15 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
   "policy": "Source titles and short feed excerpts only; open the publisher URL for full details.",
