@@ -1,6 +1,106 @@
 {
-  "updated_at": "2026-12-14T14:57:16.672547+00:00",
+  "updated_at": "2026-12-15T19:52:25.386820+00:00",
   "items": [
+    {
+      "source": "Hugging Face Blog",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "category": "연구·동향",
+      "published_at": "2026-12-15T18:00:53+00:00",
+      "published_day": "2026-12-15"
+    },
+    {
+      "source": "Google AI",
+      "title": "A more helpful creative agent in Google Flow",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "category": "연구·동향",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "published_day": "2026-12-15"
+    },
+    {
+      "source": "Google AI",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "category": "신모델·출시",
+      "published_at": "2026-12-15T17:30:00+00:00",
+      "published_day": "2026-12-15"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "category": "연구·동향",
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "published_day": "2026-12-15"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "category": "연구·동향",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "published_day": "2026-12-15"
+    },
+    {
+      "source": "OpenAI",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday…",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "category": "연구·동향",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "published_day": "2026-12-14"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "category": "연구·동향",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "published_day": "2026-12-14"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary_ko": "OpenAI의 AI 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "category": "업데이트",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "published_day": "2026-12-14"
+    },
+    {
+      "source": "OpenAI",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "category": "연구·동향",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "published_day": "2026-12-14"
+    },
+    {
+      "source": "OpenAI",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "category": "연구·동향",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "published_day": "2026-12-14"
+    },
     {
       "source": "OpenAI",
       "title": "Introducing GPT‑6.3 Astra",
@@ -20,16 +120,6 @@
       "category": "신모델·출시",
       "published_at": "2026-12-11T00:00:00+00:00",
       "published_day": "2026-12-11"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "The Open Data Behind Nemotron Models",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "category": "연구·동향",
-      "published_at": "2026-12-10T19:15:09+00:00",
-      "published_day": "2026-12-10"
     },
     {
       "source": "Google AI",
@@ -102,16 +192,6 @@
       "published_day": "2026-12-09"
     },
     {
-      "source": "Hugging Face Blog",
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "category": "연구·동향",
-      "published_at": "2026-12-09T17:04:49+00:00",
-      "published_day": "2026-12-09"
-    },
-    {
       "source": "Google AI",
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
@@ -143,20 +223,20 @@
     },
     {
       "source": "Google AI",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "category": "연구·동향",
       "published_at": "2026-12-08T17:00:00+00:00",
       "published_day": "2026-12-08"
     },
     {
       "source": "Google AI",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "category": "연구·동향",
       "published_at": "2026-12-08T17:00:00+00:00",
       "published_day": "2026-12-08"
@@ -172,16 +252,6 @@
       "published_day": "2026-12-08"
     },
     {
-      "source": "OpenAI",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "category": "연구·동향",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "published_day": "2026-12-08"
-    },
-    {
       "source": "Google AI",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
@@ -190,36 +260,6 @@
       "category": "평가·성능",
       "published_at": "2026-12-07T18:00:00+00:00",
       "published_day": "2026-12-07"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "category": "연구·동향",
-      "published_at": "2026-12-05T09:00:00+00:00",
-      "published_day": "2026-12-05"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "category": "연구·동향",
-      "published_at": "2026-12-04T15:30:06+00:00",
-      "published_day": "2026-12-04"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "category": "연구·동향",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "published_day": "2026-12-04"
     },
     {
       "source": "Hugging Face Blog",
@@ -242,36 +282,6 @@
       "published_day": "2026-12-03"
     },
     {
-      "source": "OpenAI",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "category": "연구·동향",
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "published_day": "2026-12-03"
-    },
-    {
-      "source": "Google AI",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "category": "신모델·출시",
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "published_day": "2026-12-03"
-    },
-    {
-      "source": "OpenAI",
-      "title": "The demand for frontier intelligence",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "category": "연구·동향",
-      "published_at": "2026-12-02T20:00:00+00:00",
-      "published_day": "2026-12-02"
-    },
-    {
       "source": "Hugging Face Blog",
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "summary": "AI 평가 및 성능 관련 발표입니다. 방법론과 근거는 원문에서 확인하세요.",
@@ -280,16 +290,6 @@
       "category": "평가·성능",
       "published_at": "2026-12-02T00:00:00+00:00",
       "published_day": "2026-12-02"
-    },
-    {
-      "source": "Google AI",
-      "title": "How agents are reshaping software engineering",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "summary_ko": "Google AI의 AI 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "category": "업데이트",
-      "published_at": "2026-11-30T17:00:00+00:00",
-      "published_day": "2026-11-30"
     },
     {
       "source": "Hugging Face Blog",
