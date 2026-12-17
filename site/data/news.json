@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-12-16T11:56:54.421747+00:00",
+  "updated_at": "2026-12-17T06:41:54.377964+00:00",
   "items": [
+    {
+      "source": "Google AI",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "category": "신모델·출시",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "published_day": "2026-12-16"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "category": "연구·동향",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "published_day": "2026-12-16"
+    },
     {
       "source": "Hugging Face Blog",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
@@ -73,6 +93,16 @@
     },
     {
       "source": "OpenAI",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary_ko": "OpenAI의 AI 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "category": "업데이트",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "published_day": "2026-12-14"
+    },
+    {
+      "source": "OpenAI",
       "title": "How teams across MIXI build software with Codex",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
@@ -88,16 +118,6 @@
       "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "category": "연구·동향",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "published_day": "2026-12-14"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "summary_ko": "OpenAI의 AI 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "category": "업데이트",
       "published_at": "2026-12-14T00:00:00+00:00",
       "published_day": "2026-12-14"
     },
@@ -223,20 +243,20 @@
     },
     {
       "source": "Google AI",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "category": "연구·동향",
       "published_at": "2026-12-08T17:00:00+00:00",
       "published_day": "2026-12-08"
     },
     {
       "source": "Google AI",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
       "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "category": "연구·동향",
       "published_at": "2026-12-08T17:00:00+00:00",
       "published_day": "2026-12-08"
@@ -272,16 +292,6 @@
       "published_day": "2026-12-04"
     },
     {
-      "source": "Google AI",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "summary_ko": "Google AI에서 Gemini 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "category": "신모델·출시",
-      "published_at": "2026-12-03T18:00:00+00:00",
-      "published_day": "2026-12-03"
-    },
-    {
       "source": "Hugging Face Blog",
       "title": "Voice Code Bench joins the Open ASR Leaderboard",
       "summary": "AI 평가 및 성능 관련 발표입니다. 방법론과 근거는 원문에서 확인하세요.",
@@ -290,21 +300,11 @@
       "category": "평가·성능",
       "published_at": "2026-12-02T00:00:00+00:00",
       "published_day": "2026-12-02"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "category": "연구·동향",
-      "published_at": "2026-11-30T15:10:01+00:00",
-      "published_day": "2026-11-30"
     }
   ],
   "sources": {
     "OpenAI": "OK: 20 recent links",
-    "Google AI": "OK: 13 recent links",
+    "Google AI": "OK: 14 recent links",
     "Hugging Face Blog": "OK: 13 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
