@@ -1,6 +1,46 @@
 {
-  "updated_at": "2026-12-17T06:41:54.377964+00:00",
+  "updated_at": "2026-12-18T05:57:54.993465+00:00",
   "items": [
+    {
+      "source": "Hugging Face Blog",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "category": "연구·동향",
+      "published_at": "2026-12-17T19:24:18+00:00",
+      "published_day": "2026-12-17"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "category": "연구·동향",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "published_day": "2026-12-17"
+    },
+    {
+      "source": "Google AI",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "category": "연구·동향",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "published_day": "2026-12-17"
+    },
+    {
+      "source": "Google AI",
+      "title": "What artists taught us about creative tools in 2026",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "category": "연구·동향",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "published_day": "2026-12-17"
+    },
     {
       "source": "Google AI",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -20,16 +60,6 @@
       "category": "연구·동향",
       "published_at": "2026-12-16T00:00:00+00:00",
       "published_day": "2026-12-16"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "category": "연구·동향",
-      "published_at": "2026-12-15T18:00:53+00:00",
-      "published_day": "2026-12-15"
     },
     {
       "source": "Google AI",
@@ -93,16 +123,6 @@
     },
     {
       "source": "OpenAI",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "summary_ko": "OpenAI의 AI 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "category": "업데이트",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "published_day": "2026-12-14"
-    },
-    {
-      "source": "OpenAI",
       "title": "How teams across MIXI build software with Codex",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
@@ -118,6 +138,16 @@
       "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "category": "연구·동향",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "published_day": "2026-12-14"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary_ko": "OpenAI의 AI 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "category": "업데이트",
       "published_at": "2026-12-14T00:00:00+00:00",
       "published_day": "2026-12-14"
     },
@@ -159,16 +189,6 @@
       "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "category": "연구·동향",
       "published_at": "2026-12-10T17:00:00+00:00",
-      "published_day": "2026-12-10"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "category": "연구·동향",
-      "published_at": "2026-12-10T15:05:52+00:00",
       "published_day": "2026-12-10"
     },
     {
@@ -252,16 +272,6 @@
       "published_day": "2026-12-08"
     },
     {
-      "source": "Google AI",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "category": "연구·동향",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "published_day": "2026-12-08"
-    },
-    {
       "source": "OpenAI",
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
@@ -270,16 +280,6 @@
       "category": "연구·동향",
       "published_at": "2026-12-08T08:00:00+00:00",
       "published_day": "2026-12-08"
-    },
-    {
-      "source": "Google AI",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "summary_ko": "Google AI의 AI 관련 평가·성능 관련 발표입니다. 실제 순위 및 비교 근거는 원문에서 확인하세요.",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "category": "평가·성능",
-      "published_at": "2026-12-07T18:00:00+00:00",
-      "published_day": "2026-12-07"
     },
     {
       "source": "Hugging Face Blog",
@@ -305,7 +305,7 @@
   "sources": {
     "OpenAI": "OK: 20 recent links",
     "Google AI": "OK: 14 recent links",
-    "Hugging Face Blog": "OK: 13 recent links",
+    "Hugging Face Blog": "OK: 12 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
   "policy": "Source titles and short feed excerpts only; open the publisher URL for full details.",
