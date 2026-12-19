@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-18T05:57:54.993465+00:00",
+  "updated_at": "2026-12-19T05:47:03.418172+00:00",
   "items": [
+    {
+      "source": "Google AI",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "category": "연구·동향",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "published_day": "2026-12-18"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "category": "연구·동향",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "published_day": "2026-12-18"
+    },
+    {
+      "source": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "summary_ko": "OpenAI에서 발표한 GPT 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "category": "연구·동향",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "published_day": "2026-12-18"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "summary_ko": "OpenAI에서 GPT 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": "신모델·출시",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "published_day": "2026-12-18"
+    },
+    {
+      "source": "OpenAI",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "summary_ko": "OpenAI에서 발표한 GPT 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "category": "연구·동향",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "published_day": "2026-12-18"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "category": "연구·동향",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "published_day": "2026-12-18"
+    },
+    {
+      "source": "OpenAI",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "category": "연구·동향",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "published_day": "2026-12-18"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "AI 평가 및 성능 관련 발표입니다. 방법론과 근거는 원문에서 확인하세요.",
+      "summary_ko": "Hugging Face Blog의 Qwen 관련 평가·성능 관련 발표입니다. 실제 순위 및 비교 근거는 원문에서 확인하세요.",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "category": "평가·성능",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "published_day": "2026-12-18"
+    },
     {
       "source": "Hugging Face Blog",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -133,16 +213,6 @@
     },
     {
       "source": "OpenAI",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "category": "연구·동향",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "published_day": "2026-12-14"
-    },
-    {
-      "source": "OpenAI",
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "summary_ko": "OpenAI의 AI 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
@@ -150,26 +220,6 @@
       "category": "업데이트",
       "published_at": "2026-12-14T00:00:00+00:00",
       "published_day": "2026-12-14"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Introducing GPT‑6.3 Astra",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "summary_ko": "OpenAI에서 GPT 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "category": "신모델·출시",
-      "published_at": "2026-12-11T19:00:00+00:00",
-      "published_day": "2026-12-11"
-    },
-    {
-      "source": "OpenAI",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before th…",
-      "summary_ko": "OpenAI에서 GPT 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "category": "신모델·출시",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "published_day": "2026-12-11"
     },
     {
       "source": "Google AI",
@@ -222,16 +272,6 @@
       "published_day": "2026-12-09"
     },
     {
-      "source": "OpenAI",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "category": "연구·동향",
-      "published_at": "2026-12-09T18:00:00+00:00",
-      "published_day": "2026-12-09"
-    },
-    {
       "source": "Google AI",
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
@@ -239,16 +279,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "category": "연구·동향",
       "published_at": "2026-12-09T17:00:00+00:00",
-      "published_day": "2026-12-09"
-    },
-    {
-      "source": "OpenAI",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "category": "연구·동향",
-      "published_at": "2026-12-09T16:00:00+00:00",
       "published_day": "2026-12-09"
     },
     {
@@ -262,26 +292,6 @@
       "published_day": "2026-12-09"
     },
     {
-      "source": "Google AI",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "category": "연구·동향",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "published_day": "2026-12-08"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "category": "연구·동향",
-      "published_at": "2026-12-08T08:00:00+00:00",
-      "published_day": "2026-12-08"
-    },
-    {
       "source": "Hugging Face Blog",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
@@ -290,20 +300,10 @@
       "category": "연구·동향",
       "published_at": "2026-12-04T00:00:00+00:00",
       "published_day": "2026-12-04"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "summary": "AI 평가 및 성능 관련 발표입니다. 방법론과 근거는 원문에서 확인하세요.",
-      "summary_ko": "Hugging Face Blog의 AI 관련 평가·성능 관련 발표입니다. 실제 순위 및 비교 근거는 원문에서 확인하세요.",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "category": "평가·성능",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "published_day": "2026-12-02"
     }
   ],
   "sources": {
-    "OpenAI": "OK: 20 recent links",
+    "OpenAI": "OK: 26 recent links",
     "Google AI": "OK: 14 recent links",
     "Hugging Face Blog": "OK: 12 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
