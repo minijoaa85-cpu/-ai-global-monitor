@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-21T06:28:29.071502+00:00",
+  "updated_at": "2026-12-22T07:05:58.611326+00:00",
   "items": [
+    {
+      "source": "Hugging Face Blog",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "category": "연구·동향",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "published_day": "2026-12-21"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
+      "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "category": "연구·동향",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "published_day": "2026-12-21"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve pr…",
+      "summary_ko": "OpenAI에서 AI 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://openai.com/index/voyager",
+      "category": "신모델·출시",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "published_day": "2026-12-21"
+    },
+    {
+      "source": "OpenAI",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "summary_ko": "OpenAI에서 GPT 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "category": "신모델·출시",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "published_day": "2026-12-21"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summary_ko": "OpenAI에서 GPT 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "category": "신모델·출시",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "published_day": "2026-12-21"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summary_ko": "OpenAI에서 GPT 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "category": "신모델·출시",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "published_day": "2026-12-21"
+    },
     {
       "source": "Google AI",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -43,10 +103,10 @@
     },
     {
       "source": "OpenAI",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "summary_ko": "OpenAI에서 발표한 GPT 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "category": "연구·동향",
       "published_at": "2026-12-18T00:00:00+00:00",
       "published_day": "2026-12-18"
@@ -63,10 +123,10 @@
     },
     {
       "source": "OpenAI",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "summary_ko": "OpenAI에서 발표한 GPT 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "category": "연구·동향",
       "published_at": "2026-12-18T00:00:00+00:00",
       "published_day": "2026-12-18"
@@ -182,46 +242,6 @@
       "published_day": "2026-12-15"
     },
     {
-      "source": "OpenAI",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday…",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "category": "연구·동향",
-      "published_at": "2026-12-14T20:00:00+00:00",
-      "published_day": "2026-12-14"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "category": "연구·동향",
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "published_day": "2026-12-14"
-    },
-    {
-      "source": "OpenAI",
-      "title": "How teams across MIXI build software with Codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "category": "연구·동향",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "published_day": "2026-12-14"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "summary_ko": "OpenAI의 AI 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "category": "업데이트",
-      "published_at": "2026-12-14T00:00:00+00:00",
-      "published_day": "2026-12-14"
-    },
-    {
       "source": "Google AI",
       "title": "New updates to SynthID Detector",
       "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
@@ -280,32 +300,12 @@
       "category": "연구·동향",
       "published_at": "2026-12-09T17:00:00+00:00",
       "published_day": "2026-12-09"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "summary": "새 모델·제품 공개 관련 공식 발표입니다. 세부 출시 조건은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 AI 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "category": "신모델·출시",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "published_day": "2026-12-09"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "summary": "AI 업계 공식 소식입니다. 자세한 내용은 원문을 확인하세요.",
-      "summary_ko": "Hugging Face Blog에서 발표한 Qwen 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://huggingface.co/blog/qwen4",
-      "category": "연구·동향",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "published_day": "2026-12-04"
     }
   ],
   "sources": {
-    "OpenAI": "OK: 26 recent links",
+    "OpenAI": "OK: 30 recent links",
     "Google AI": "OK: 14 recent links",
-    "Hugging Face Blog": "OK: 12 recent links",
+    "Hugging Face Blog": "OK: 13 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
   "policy": "Source titles and short feed excerpts only; open the publisher URL for full details.",
