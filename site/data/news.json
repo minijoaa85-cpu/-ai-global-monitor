@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-22T07:05:58.611326+00:00",
+  "updated_at": "2026-12-23T06:37:36.886228+00:00",
   "items": [
+    {
+      "source": "OpenAI",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expande…",
+      "summary_ko": "OpenAI에서 GPT 관련 모델·제품 출시 또는 제공 확대 소식을 발표했습니다. 변경 범위와 제공 시점은 원문을 확인하세요.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "category": "신모델·출시",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "published_day": "2026-12-22"
+    },
+    {
+      "source": "OpenAI",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "summary_ko": "OpenAI의 AI 관련 기능·지원 범위 업데이트 소식입니다. 구체적인 변경 사항은 원문을 확인하세요.",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "category": "업데이트",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "published_day": "2026-12-22"
+    },
+    {
+      "source": "OpenAI",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "category": "연구·동향",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "published_day": "2026-12-22"
+    },
     {
       "source": "Hugging Face Blog",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -99,36 +129,6 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "category": "신모델·출시",
       "published_at": "2026-12-18T08:00:00+00:00",
-      "published_day": "2026-12-18"
-    },
-    {
-      "source": "OpenAI",
-      "title": "From better models to faster inference with Etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "category": "연구·동향",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "published_day": "2026-12-18"
-    },
-    {
-      "source": "OpenAI",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "summary_ko": "OpenAI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "category": "연구·동향",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "published_day": "2026-12-18"
-    },
-    {
-      "source": "OpenAI",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "summary_ko": "OpenAI에서 발표한 GPT 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "category": "연구·동향",
-      "published_at": "2026-12-18T00:00:00+00:00",
       "published_day": "2026-12-18"
     },
     {
@@ -303,9 +303,9 @@
     }
   ],
   "sources": {
-    "OpenAI": "OK: 30 recent links",
+    "OpenAI": "OK: 29 recent links",
     "Google AI": "OK: 14 recent links",
-    "Hugging Face Blog": "OK: 13 recent links",
+    "Hugging Face Blog": "OK: 12 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
   },
   "policy": "Source titles and short feed excerpts only; open the publisher URL for full details.",
