@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T07:04:54.434308+00:00",
+  "generated_at": "2026-12-26T06:47:31.356716+00:00",
   "benchmark_week": "2026-12-21",
   "latest_model_count": 227,
   "benchmark_records": 570,
   "benchmark_boards": 7,
-  "weekly_news_count": 13,
+  "weekly_news_count": 9,
   "headline": "이번 주는 신모델·출시 소식이 두드러졌으며, Arena 7개 평가 영역의 최신 공개 점수를 확인했습니다.",
   "insights": [
-    "공식 링크 기준 최근 7일은 신모델·출시 기사 6건이 가장 많이 수집됐습니다. 수집량은 업계 전체 관심도를 대표하지 않습니다.",
+    "공식 링크 기준 최근 7일은 신모델·출시 기사 5건이 가장 많이 수집됐습니다. 수집량은 업계 전체 관심도를 대표하지 않습니다.",
     "동일 평가 조건의 점수 상승 207건·하락 140건(변동 347건). 예시: 텍스트 영역에서 GLM-5.3-Flash 공식 순위 하락 6계단. 표본 제한과 신뢰구간을 함께 확인해야 합니다.",
     "최근 공식 발표: OpenAI의 ‘The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra’ 관련 세부 사항은 원문을 확인하세요."
   ],
