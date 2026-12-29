@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-28T07:29:54.128668+00:00",
+  "updated_at": "2026-12-29T07:43:57.930867+00:00",
   "items": [
+    {
+      "source": "Google AI",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "category": "연구·동향",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "published_day": "2026-12-28"
+    },
     {
       "source": "OpenAI",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -290,20 +300,10 @@
       "category": "연구·동향",
       "published_at": "2026-12-09T19:14:53+00:00",
       "published_day": "2026-12-09"
-    },
-    {
-      "source": "Google AI",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "summary_ko": "Google AI에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "category": "연구·동향",
-      "published_at": "2026-12-09T17:00:00+00:00",
-      "published_day": "2026-12-09"
     }
   ],
   "sources": {
-    "OpenAI": "OK: 25 recent links",
+    "OpenAI": "OK: 24 recent links",
     "Google AI": "OK: 13 recent links",
     "Hugging Face Blog": "OK: 11 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
