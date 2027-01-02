@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:42:33.757923+00:00",
+  "updated_at": "2027-01-02T07:15:31.262782+00:00",
   "items": [
     {
       "source": "Hugging Face Blog",
@@ -8,8 +8,8 @@
       "summary_ko": "Hugging Face Blog에서 발표한 AI 관련 연구·산업 동향입니다. 세부 내용과 근거는 원문을 확인하세요.",
       "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "category": "연구·동향",
-      "published_at": "2026-12-30T00:00:00+00:00",
-      "published_day": "2026-12-30"
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "published_day": "2026-12-31"
     },
     {
       "source": "Google AI",
@@ -263,7 +263,7 @@
     }
   ],
   "sources": {
-    "OpenAI": "OK: 19 recent links",
+    "OpenAI": "OK: 18 recent links",
     "Google AI": "OK: 7 recent links",
     "Hugging Face Blog": "OK: 9 recent links",
     "GitHub Copilot": "ERROR: No relevant recent feed entries"
